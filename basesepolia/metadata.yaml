@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../schema.json
+chainId: 84532
+displayName: Basesepolia
+domainId: 84532
+isTestnet: true
+name: basesepolia
+nativeToken:
+  decimals: 18
+  name: Ether
+  symbol: ETH
+protocol: ethereum
+rpcUrls:
+  - http: https://base-sepolia-rpc.publicnode.com
+technicalStack: opstack

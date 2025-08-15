@@ -1,0 +1,19 @@
+{
+  "name": "hyperlane-relayer-zeabur",
+  "version": "1.0.0",
+  "description": "Hyperlane relayer for coretestnet, arbitrumsepolia, and basesepolia",
+  "main": "index.js",
+  "scripts": {
+    "start": "hyperlane relayer --chains coretestnet,arbitrumsepolia,basesepolia",
+    "install-hyperlane": "npm install -g @hyperlane-xyz/cli"
+  },
+  "dependencies": {
+    "@hyperlane-xyz/cli": "^16.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["hyperlane", "relayer", "blockchain"],
+  "author": "Your Name",
+  "license": "MIT"
+}

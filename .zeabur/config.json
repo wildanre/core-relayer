@@ -1,0 +1,12 @@
+{
+  "name": "hyperlane-relayer",
+  "services": [
+    {
+      "name": "relayer",
+      "dockerfile": "Dockerfile",
+      "environment": {
+        "NODE_ENV": "production"
+      }
+    }
+  ]
+}

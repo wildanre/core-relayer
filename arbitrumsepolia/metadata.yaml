@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../schema.json
+chainId: 421614
+displayName: Arbitrumsepolia
+domainId: 421614
+index:
+  from: 181996396
+isTestnet: true
+name: arbitrumsepolia
+nativeToken:
+  decimals: 18
+  name: Ether
+  symbol: ETH
+protocol: ethereum
+rpcUrls:
+  - http: https://sepolia-rollup.arbitrum.io/rpc
+technicalStack: arbitrumnitro
